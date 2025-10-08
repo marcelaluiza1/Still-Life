@@ -1,0 +1,48 @@
+
+body{
+	width: 100vw;
+	height: 100vh;
+	background: linear-gradient(white, black);
+}
+
+#orangecircle{
+
+	width: 200px;
+	height: 200px;
+	background-color: orange;
+	border-radius: 50%;
+	position:absolute;
+	top: 200px;
+	box-shadow: 80px 100px 60px black;
+}
+#shadow{
+	width: 200px;
+	height: 200px;
+	background-color: black;
+	border-radius: 50%;
+	width: 200px;
+	height: 200px;
+}
+
+#purplecircle{
+	width:400px;
+	height: 300px;
+	background-color: purple;
+	border-radius: 40%;
+	position: absolute;
+	left: 300px;
+	top: 20px;
+	box-shadow: 50px 60px 40px black;
+	}
+
+	#greencircle{
+
+		width:300px;
+		height: 200px;
+		background-color: limegreen;
+		border-radius: 75%;
+		position:absolute;
+		top: 200px;
+		left: 500px;
+		box-shadow: 50px 60px 70px black;
+	}
